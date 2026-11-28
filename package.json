@@ -1,0 +1,41 @@
+{
+  "name": "little-explorers-app",
+  "version": "1.1.0",
+  "description": "English and Arabic learning adventures, creative play, and parent progress tools.",
+  "main": "index.ts",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios",
+    "web": "expo start --web",
+    "backend": "node --no-warnings --experimental-strip-types server/index.mjs",
+    "typecheck": "tsc --noEmit",
+    "export:web": "expo export --platform web",
+    "test": "node --experimental-strip-types --test tests/*.test.mjs",
+    "test:browser": "node --experimental-strip-types tests/browser-smoke.cjs",
+    "test:audio-browser": "node tests/audio-browser.cjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "private": true,
+  "dependencies": {
+    "@expo-google-fonts/poppins": "^0.4.1",
+    "@react-native-async-storage/async-storage": "^2.2.0",
+    "expo": "~58.0.24",
+    "expo-audio": "~58.0.12",
+    "expo-font": "^58.0.12",
+    "expo-speech": "^58.0.4",
+    "expo-status-bar": "^58.0.5",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0",
+    "react-native": "^0.88.1",
+    "react-native-safe-area-context": "^5.11.1",
+    "react-native-svg": "^15.16.0",
+    "react-native-web": "^0.21.4"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.0",
+    "typescript": "^7.0.2"
+  }
+}

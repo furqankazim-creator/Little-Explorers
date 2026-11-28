@@ -1,0 +1,473 @@
+{
+  "provider": "Microsoft Edge text-to-speech via edge-tts",
+  "voices": {
+    "ar": "ar-SA-ZariyahNeural",
+    "en": "en-US-AriaNeural"
+  },
+  "rate": "-10%",
+  "generated": "2026-11-18",
+  "entries": [
+    {
+      "language": "en",
+      "kind": "word",
+      "text": "Lion",
+      "file": "en-lion-word.mp3",
+      "sha256": "e6cee1c7cfa55db28c2f5e89eaa332afebd2b4b95fe88438dc4a6f704941dc09"
+    },
+    {
+      "language": "en",
+      "kind": "word",
+      "text": "Elephant",
+      "file": "en-elephant-word.mp3",
+      "sha256": "dab78a76c611762edc946864f1c2e19bcab7ef9854c4b2cef6aa25f3a2b1b0a9"
+    },
+    {
+      "language": "en",
+      "kind": "word",
+      "text": "Zebra",
+      "file": "en-zebra-word.mp3",
+      "sha256": "13a818bd7ed6cb47d6766e3bc8d2f54b045b49c62870fa6a2d09636c219a0f95"
+    },
+    {
+      "language": "en",
+      "kind": "word",
+      "text": "Whale",
+      "file": "en-whale-word.mp3",
+      "sha256": "2d363fc716948ee808f9bb8eb0b33c38f88bb01b0b8bf9ce6c58a63b30c5fab5"
+    },
+    {
+      "language": "en",
+      "kind": "word",
+      "text": "Dog",
+      "file": "en-dog-word.mp3",
+      "sha256": "2ec396dbcaa2bbe111631e83601e064e9548be5ee870564413e77e8f96b91c92"
+    },
+    {
+      "language": "en",
+      "kind": "word",
+      "text": "Cat",
+      "file": "en-cat-word.mp3",
+      "sha256": "ab630f9c2bfbf278cc7c567d4405b9d92350df344bce059045b3f4e355b20ff3"
+    },
+    {
+      "language": "en",
+      "kind": "word",
+      "text": "Cow",
+      "file": "en-cow-word.mp3",
+      "sha256": "f62d5f13aaf2980fe30ff3f0c057d637d94c6e0d026d41c5be50762fbed52d7c"
+    },
+    {
+      "language": "en",
+      "kind": "word",
+      "text": "Monkey",
+      "file": "en-monkey-word.mp3",
+      "sha256": "4e683153b1a1aa67a9f45aa8e8ec80c72585333d15dda0fd1aa361b75e748686"
+    },
+    {
+      "language": "en",
+      "kind": "word",
+      "text": "Penguin",
+      "file": "en-penguin-word.mp3",
+      "sha256": "5c3a069f6eb5a4f6ca9044dc2832c99dcbbf9ecb292a0335de20275aa05d650d"
+    },
+    {
+      "language": "en",
+      "kind": "word",
+      "text": "Rabbit",
+      "file": "en-rabbit-word.mp3",
+      "sha256": "bfce0383c8d9ee2b9d169d6c1971399b14ed566c07fbeed92df92314ba5ba908"
+    },
+    {
+      "language": "en",
+      "kind": "word",
+      "text": "Duck",
+      "file": "en-duck-word.mp3",
+      "sha256": "7639fe6d199a3ded4e6c9a1fedcc479fd91f1fa8667f350644e50ca328b64834"
+    },
+    {
+      "language": "en",
+      "kind": "word",
+      "text": "Giraffe",
+      "file": "en-giraffe-word.mp3",
+      "sha256": "3beaa94fa9cabe762d6bb58c527e6d63884f82b565d2db3cf69f90e20cbe1837"
+    },
+    {
+      "language": "en",
+      "kind": "word",
+      "text": "Apple",
+      "file": "en-apple-word.mp3",
+      "sha256": "8bf7f1a4e31ed264eba8ae1d00f8bc2ff543707f5007b986f53417dc5895407c"
+    },
+    {
+      "language": "en",
+      "kind": "word",
+      "text": "Banana",
+      "file": "en-banana-word.mp3",
+      "sha256": "418b6cb3d5f5e09037917b4443f7c244e8f882b0a42108621ef43eeaa0cb6179"
+    },
+    {
+      "language": "en",
+      "kind": "word",
+      "text": "Mango",
+      "file": "en-mango-word.mp3",
+      "sha256": "4268d5d304a03225a345df96be08108623b58a9e1cfdb3cc2f75327b2ad422f3"
+    },
+    {
+      "language": "en",
+      "kind": "word",
+      "text": "Orange",
+      "file": "en-orange-word.mp3",
+      "sha256": "faddb9478b70999d6a66eca806d53017d4aacac760a8f6fdecd80fbf2b40b285"
+    },
+    {
+      "language": "en",
+      "kind": "word",
+      "text": "Strawberry",
+      "file": "en-strawberry-word.mp3",
+      "sha256": "eaa3f04419076843a94aef3e67c2b78c9a84ed4de444d56189e7107eeb044811"
+    },
+    {
+      "language": "en",
+      "kind": "word",
+      "text": "Grapes",
+      "file": "en-grapes-word.mp3",
+      "sha256": "c3afce8e83e8d00f36842c936ca9768468533dd1634d405f2700055cae72f09f"
+    },
+    {
+      "language": "en",
+      "kind": "word",
+      "text": "Watermelon",
+      "file": "en-watermelon-word.mp3",
+      "sha256": "e378333d1e78cfd155df791159372413783ef12c70373b3bd278bb073c8669ce"
+    },
+    {
+      "language": "en",
+      "kind": "word",
+      "text": "Pineapple",
+      "file": "en-pineapple-word.mp3",
+      "sha256": "1250d4f3fc38946588c4201a1e5d4a0ee5b8a9077fe43368129fa88c18bcf0af"
+    },
+    {
+      "language": "en",
+      "kind": "word",
+      "text": "Papaya",
+      "file": "en-papaya-word.mp3",
+      "sha256": "93fadf309076b72027f50cbad14424dcd514b40c9e2bff8ea63b9fcbc5511778"
+    },
+    {
+      "language": "en",
+      "kind": "word",
+      "text": "Lemon",
+      "file": "en-lemon-word.mp3",
+      "sha256": "89633030f66672014d6d2e01413a5cb9caf8950b7b4ed5a29f170bcdd86c4657"
+    },
+    {
+      "language": "en",
+      "kind": "word",
+      "text": "Carrot",
+      "file": "en-carrot-word.mp3",
+      "sha256": "a7736497fca168c87fae5b3fce1d81d7f71640fcadd6c67fc2b6b08458e32f6c"
+    },
+    {
+      "language": "en",
+      "kind": "word",
+      "text": "Broccoli",
+      "file": "en-broccoli-word.mp3",
+      "sha256": "a80e240989287ef34193129ce18a4602ca3fa3a2d5b07e578a5f27e132046c1a"
+    },
+    {
+      "language": "en",
+      "kind": "word",
+      "text": "Tomato",
+      "file": "en-tomato-word.mp3",
+      "sha256": "8a0d6fca410980a9ed77ce5d4abcd404138da46e77b06a60600f128fe70e4400"
+    },
+    {
+      "language": "en",
+      "kind": "word",
+      "text": "Potato",
+      "file": "en-potato-word.mp3",
+      "sha256": "093a484aca8e560e2b5259541992ca436dc600a3f8757ee24d59aa6b651d36a7"
+    },
+    {
+      "language": "en",
+      "kind": "word",
+      "text": "Corn",
+      "file": "en-corn-word.mp3",
+      "sha256": "6c4b23ca95b73d5de13cb994fad3a8aca30271685c0ea6273c1bd3bfd7b04057"
+    },
+    {
+      "language": "en",
+      "kind": "word",
+      "text": "Pumpkin",
+      "file": "en-pumpkin-word.mp3",
+      "sha256": "3cae5825815b85919932277774b7a90b24b618130e0f72c62b1ced860efd337a"
+    },
+    {
+      "language": "en",
+      "kind": "word",
+      "text": "Cucumber",
+      "file": "en-cucumber-word.mp3",
+      "sha256": "0bf47719741ae05c72918767f23d2c40ad159be99cdd48f018dbbdc9183c2d03"
+    },
+    {
+      "language": "en",
+      "kind": "word",
+      "text": "Onion",
+      "file": "en-onion-word.mp3",
+      "sha256": "ed096a8eac70dfc4f8dd9060f8715e1f3d206ad480354de8b93860b600f9b700"
+    },
+    {
+      "language": "en",
+      "kind": "word",
+      "text": "Peas",
+      "file": "en-peas-word.mp3",
+      "sha256": "02c405a189422317c23fdddf49d2b6cf8e615e6d5d2ded5119856c16d89d8c40"
+    },
+    {
+      "language": "en",
+      "kind": "word",
+      "text": "Spinach",
+      "file": "en-spinach-word.mp3",
+      "sha256": "b7bb966f6d180d111e49b2c2e4fa24b3e3b586d8c0484846d18508db8f677b2e"
+    },
+    {
+      "language": "en",
+      "kind": "word",
+      "text": "Bread",
+      "file": "en-bread-word.mp3",
+      "sha256": "100025a9c16effb25a7c29f72fee9e977dd4a43d9b58833d0c37a6fc62527b07"
+    },
+    {
+      "language": "en",
+      "kind": "word",
+      "text": "Cheese",
+      "file": "en-cheese-word.mp3",
+      "sha256": "376ec793b6b120c76a2c2f1d5c3a98e168ebe9794c7e0c9dc7fc07aa5b3271bc"
+    },
+    {
+      "language": "en",
+      "kind": "word",
+      "text": "Egg",
+      "file": "en-egg-word.mp3",
+      "sha256": "65c50f75074c16ccb6173b152b41ed13d037f118bdb4061ca7a6ee412877bcaf"
+    },
+    {
+      "language": "en",
+      "kind": "word",
+      "text": "Milk",
+      "file": "en-milk-word.mp3",
+      "sha256": "efbc2260a47c80c7c1f7004293d0be4ffd34122b79372a9ea2781085cd010289"
+    },
+    {
+      "language": "en",
+      "kind": "word",
+      "text": "Rice",
+      "file": "en-rice-word.mp3",
+      "sha256": "5433dd77b5698fab1b2cad810fa52dffbaa125d9c2e152513c3b8e221d35478f"
+    },
+    {
+      "language": "en",
+      "kind": "word",
+      "text": "Honey",
+      "file": "en-honey-word.mp3",
+      "sha256": "aae9b95c5d85c3dbb4142b27bad8edbcbd91d0a0cc07ef5a537c945375982343"
+    },
+    {
+      "language": "en",
+      "kind": "word",
+      "text": "Pizza",
+      "file": "en-pizza-word.mp3",
+      "sha256": "d9084e5f0910e0897c6c9cd69a2e89c48ec83f8cb7407242a73569ddc7f947ed"
+    },
+    {
+      "language": "en",
+      "kind": "word",
+      "text": "Pasta",
+      "file": "en-pasta-word.mp3",
+      "sha256": "04c1b7722f3936cbd83f098a6aec6c3fb1d85a1fcc47757ec604847ce9104674"
+    },
+    {
+      "language": "en",
+      "kind": "word",
+      "text": "Yogurt",
+      "file": "en-yogurt-word.mp3",
+      "sha256": "4564d23900d7297c17965b8f19138d959fde197a4729357f03acb39151c58e98"
+    },
+    {
+      "language": "en",
+      "kind": "word",
+      "text": "Butter",
+      "file": "en-butter-word.mp3",
+      "sha256": "d51b4bf5b1f491cbaa0a172af0132b536d47e00bc4838e50e615dd09b2028e9b"
+    },
+    {
+      "language": "en",
+      "kind": "phrase",
+      "text": "A small cat.",
+      "file": "en-cat-phrase.mp3",
+      "sha256": "e61f83ab57bd220a68c861e142ae1d4fec8696de1d43ce274d533aa0478f7d7c"
+    },
+    {
+      "language": "ar",
+      "kind": "phrase",
+      "text": "قطة صغيرة.",
+      "file": "ar-cat-phrase.mp3",
+      "sha256": "c2432940a059453f555c234814d675bdc3b64202c1c58f83914e15eff267d10c"
+    },
+    {
+      "language": "en",
+      "kind": "phrase",
+      "text": "A happy dog.",
+      "file": "en-dog-phrase.mp3",
+      "sha256": "006ff127107741877c33646c8af7bdfac1369835e735139d41ec88dba9fdd21a"
+    },
+    {
+      "language": "ar",
+      "kind": "phrase",
+      "text": "كلب سعيد.",
+      "file": "ar-dog-phrase.mp3",
+      "sha256": "7955b74e13c4cf4a864b5711c3284a4d0c71b9cb0543e07837d4eb55ae8b6983"
+    },
+    {
+      "language": "en",
+      "kind": "phrase",
+      "text": "A white rabbit.",
+      "file": "en-rabbit-phrase.mp3",
+      "sha256": "96996435c613a4d715b611da9fec3f121bacc7dbc0dcfc1f05723aacff52cd94"
+    },
+    {
+      "language": "ar",
+      "kind": "phrase",
+      "text": "أرنب أبيض.",
+      "file": "ar-rabbit-phrase.mp3",
+      "sha256": "bbbf3efe5641455bfbbd10baeb6e35b5b6bf5fe3d6b8289e9629101d7f41c4ef"
+    },
+    {
+      "language": "en",
+      "kind": "phrase",
+      "text": "A little duck.",
+      "file": "en-duck-phrase.mp3",
+      "sha256": "a8832ed7b421d42af5ba8fdc69558cf5b1797527b15eb14c857c1d83499e9f90"
+    },
+    {
+      "language": "ar",
+      "kind": "phrase",
+      "text": "بطة صغيرة.",
+      "file": "ar-duck-phrase.mp3",
+      "sha256": "99278727f5716d89d8b76cf438f5b94daeae430ae95329da6c88805b20459055"
+    },
+    {
+      "language": "en",
+      "kind": "phrase",
+      "text": "Warm bread.",
+      "file": "en-bread-phrase.mp3",
+      "sha256": "2d954fd0ff3c05abd3ad23d20f4230a81a41368e348d9a03fd7d8175aca398ed"
+    },
+    {
+      "language": "ar",
+      "kind": "phrase",
+      "text": "خبز دافئ.",
+      "file": "ar-bread-phrase.mp3",
+      "sha256": "eb0d15ff7c473b032da200e901261201470d21518d2a00ed9fad15e1103a40e9"
+    },
+    {
+      "language": "en",
+      "kind": "phrase",
+      "text": "A cup of milk.",
+      "file": "en-milk-phrase.mp3",
+      "sha256": "3a91324e4ee316c773cb3d262e83ef30147f5083521f8fb6b1784a87c7ed0993"
+    },
+    {
+      "language": "ar",
+      "kind": "phrase",
+      "text": "كوب من الحليب.",
+      "file": "ar-milk-phrase.mp3",
+      "sha256": "44cf380d6f0036ade4d2d942201de19b31af9f017196f264f6fae32e2890341a"
+    },
+    {
+      "language": "en",
+      "kind": "phrase",
+      "text": "An egg for breakfast.",
+      "file": "en-egg-phrase.mp3",
+      "sha256": "552b9f5a361771ebd29370b172250126de8037bc177a61c7f5cb4416878bdb79"
+    },
+    {
+      "language": "ar",
+      "kind": "phrase",
+      "text": "بيض للإفطار.",
+      "file": "ar-egg-phrase.mp3",
+      "sha256": "c81756457872a73ba26a49d34345fdb71d4a7871e99628eae20be0faced3c7eb"
+    },
+    {
+      "language": "en",
+      "kind": "phrase",
+      "text": "A piece of cheese.",
+      "file": "en-cheese-phrase.mp3",
+      "sha256": "f200018a20338223f1c3a5b39e9905966145d08e348990b9c45148205650c082"
+    },
+    {
+      "language": "ar",
+      "kind": "phrase",
+      "text": "قطعة من الجبن.",
+      "file": "ar-cheese-phrase.mp3",
+      "sha256": "76c44afffaf9837332b3a614f4856b8048a70b983472ab9e23e9466d3fac9571"
+    },
+    {
+      "language": "en",
+      "kind": "phrase",
+      "text": "A red apple.",
+      "file": "en-apple-phrase.mp3",
+      "sha256": "1069b910ad1e9e9ac9eb1f082c3a71467a8fd09580d2462d4290e0afbb98c933"
+    },
+    {
+      "language": "ar",
+      "kind": "phrase",
+      "text": "تفاح أحمر.",
+      "file": "ar-apple-phrase.mp3",
+      "sha256": "0feb1bb4385b811876861bcde36e1bc49ccc75fc3458dc6c95ae8892e35c869b"
+    },
+    {
+      "language": "en",
+      "kind": "phrase",
+      "text": "An orange carrot.",
+      "file": "en-carrot-phrase.mp3",
+      "sha256": "285b5978475f6542d04e3019270335bfada4be879a19a2de6e99ca42f2a1f350"
+    },
+    {
+      "language": "ar",
+      "kind": "phrase",
+      "text": "جزر برتقالي.",
+      "file": "ar-carrot-phrase.mp3",
+      "sha256": "122df9f96542af71b3dde87aa000dd2e1b601e2eda4cd5e5a0b12688fa369773"
+    },
+    {
+      "language": "en",
+      "kind": "phrase",
+      "text": "A red tomato.",
+      "file": "en-tomato-phrase.mp3",
+      "sha256": "ca4a4d3b1fae0a052db8204bcd5964cb8d128a1d4c8bb86bc5b3149b77af901f"
+    },
+    {
+      "language": "ar",
+      "kind": "phrase",
+      "text": "طماطم حمراء.",
+      "file": "ar-tomato-phrase.mp3",
+      "sha256": "ca688aa47031c3c5a192a1f1451427166b9eed3fa25bbabe3b8b2957a799057f"
+    },
+    {
+      "language": "en",
+      "kind": "phrase",
+      "text": "A green cucumber.",
+      "file": "en-cucumber-phrase.mp3",
+      "sha256": "18a0e221b9a328c4377d300084bca37ad9360c8564b33c46846f7d9b10b07619"
+    },
+    {
+      "language": "ar",
+      "kind": "phrase",
+      "text": "خيار أخضر.",
+      "file": "ar-cucumber-phrase.mp3",
+      "sha256": "ba21dc1fed61d649d205f0fae126861d3da59755673e5fa78dc6ac0d2ac69573"
+    }
+  ]
+}

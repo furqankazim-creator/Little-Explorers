@@ -1,0 +1,596 @@
+{
+  "provider": "Microsoft Edge text-to-speech via edge-tts",
+  "voice": "ar-SA-ZariyahNeural",
+  "rate": "-10%",
+  "generated": "2026-11-16",
+  "entries": [
+    {
+      "id": "Lion",
+      "kind": "word",
+      "text": "أسد",
+      "file": "lion-word.mp3",
+      "sha256": "fc783f57dc615af1541acff6c864b0e39677b30a82c391fa188b76d8ddfaf5c0"
+    },
+    {
+      "id": "Lion",
+      "kind": "story",
+      "text": "حاول شبل صغير أن يزأر، فخرج صوت خافت. استمع إلى أبيه وحاول مرة أخرى. اقتربت أسرته منه، وفرح لأنه جزء من الجماعة.",
+      "file": "lion-story.mp3",
+      "sha256": "ec9a9961e6b3fa42cf4890af4c02e5532e3b1dd87e6d472a290a22a97c3dc12b"
+    },
+    {
+      "id": "Elephant",
+      "kind": "word",
+      "text": "فيل",
+      "file": "elephant-word.mp3",
+      "sha256": "71426702fa2010f27ec29fade84b35babb2fb7cecd0c23de3742201a94ab0a27"
+    },
+    {
+      "id": "Elephant",
+      "kind": "story",
+      "text": "وجدت فيلة طريقا موحلا قرب الماء. ساعدت فيلا صغيرا على السير عند حافة الطريق. وصلا إلى الماء ورشا جسميهما ليبردا.",
+      "file": "elephant-story.mp3",
+      "sha256": "f8e8731a11e63bd17625329032934b39fd76612fa84fd8f86323eacbec329f32"
+    },
+    {
+      "id": "Zebra",
+      "kind": "word",
+      "text": "حمار وحشي",
+      "file": "zebra-word.mp3",
+      "sha256": "4f8a93346354c7af3e7cbd4555a6ad8c3fbd899ea7fae75cc0f6ac78b9f67871"
+    },
+    {
+      "id": "Zebra",
+      "kind": "story",
+      "text": "كانت زينة تلعب قرب القطيع. بحثت عن خطوط أمها المألوفة بين الحيوانات. وجدتها قرب العشب وعادت إليها.",
+      "file": "zebra-story.mp3",
+      "sha256": "d0e1b08601b553f5e7cace9ca2b497969b8493d32f08b44d2fbeaee6636ea4ed"
+    },
+    {
+      "id": "Whale",
+      "kind": "word",
+      "text": "حوت",
+      "file": "whale-word.mp3",
+      "sha256": "85c96dec064c6dabc0db44250ce3ad348048b6dee9f2959ae1a46db3cab775ad"
+    },
+    {
+      "id": "Whale",
+      "kind": "story",
+      "text": "سمعت حوتة صغيرة صوتا في البحر. سبحت بجوار أمها، ثم صعدتا إلى السطح للتنفس. أصدرت الصغيرة صوتها لتنضم إلى أغنية البحر.",
+      "file": "whale-story.mp3",
+      "sha256": "5d2bd98da5ef6e5ec9eee1b729167fa6fc18e253be0bfa8653af17b586d80e9e"
+    },
+    {
+      "id": "Dog",
+      "kind": "word",
+      "text": "كلب",
+      "file": "dog-word.mp3",
+      "sha256": "dd0f310ed81141de11cc49845f3408f14dac8bf3c1902d318210a1a3ef99c6b3"
+    },
+    {
+      "id": "Dog",
+      "kind": "story",
+      "text": "أحضر كلب كرته الحمراء إلى الحديقة. تدحرجت خلف أصيص نبات. شم الكلب حول الأصيص حتى وجد الكرة وأعادها.",
+      "file": "dog-story.mp3",
+      "sha256": "c45deeec5af261bcaac80234ff371a2da571ace96c401f12dc7578783d511e2e"
+    },
+    {
+      "id": "Cat",
+      "kind": "word",
+      "text": "قطة",
+      "file": "cat-word.mp3",
+      "sha256": "4aef3d07ea53e0eeaa120303909809c975bf83454f2d58e9817ee693635cdca6"
+    },
+    {
+      "id": "Cat",
+      "kind": "story",
+      "text": "استلقت ميمي القطة في بقعة مشمسة. مرت لعبة قربها فقفزت خلفها. وبعد اللعب عادت إلى الشمس ونامت.",
+      "file": "cat-story.mp3",
+      "sha256": "dcfc7ec770f13a3f0c1b862290685c8c61febc2268755c873733dffaa57c4181"
+    },
+    {
+      "id": "Cow",
+      "kind": "word",
+      "text": "بقرة",
+      "file": "cow-word.mp3",
+      "sha256": "b6fcf7c252fd140f5289769e04336204f7e79c3cfc1d85b41af9fd0c90ecd874"
+    },
+    {
+      "id": "Cow",
+      "kind": "story",
+      "text": "ذهبت بقرة وعجلها إلى حقل أخضر. أكلا العشب، ثم اشتد الحر. استراحا معا تحت شجرة ظليلة.",
+      "file": "cow-story.mp3",
+      "sha256": "6340edf2a92f7fef93113b097b1f459553f480dee99ce05e6a696398c3ddefaa"
+    },
+    {
+      "id": "Monkey",
+      "kind": "word",
+      "text": "قرد",
+      "file": "monkey-word.mp3",
+      "sha256": "1191dc43c1d42bbc181169f17e66babb7fd499b4c9bccb81fcd483a4f05cddea"
+    },
+    {
+      "id": "Monkey",
+      "kind": "story",
+      "text": "رأى قرد ثمرة على غصن بعيد. انتقل إلى غصن أقرب وأكثر سماكة. التقط الثمرة وعاد ليأكل قرب أسرته.",
+      "file": "monkey-story.mp3",
+      "sha256": "91b649c50e143db6dab066b628aa37cf4ad107050d84bdbb723723c93a3a3042"
+    },
+    {
+      "id": "Penguin",
+      "kind": "word",
+      "text": "بطريق",
+      "file": "penguin-word.mp3",
+      "sha256": "1c42eda299a64541fd69c3c68ea2ae478accd5627d0ae869c8e33ed50851367f"
+    },
+    {
+      "id": "Penguin",
+      "kind": "story",
+      "text": "مشى بطريق صغير على الجليد بخطوات بطيئة. قفز إلى الماء فسبح بسرعة وراء الأسماك. ثم عاد إلى أصدقائه على الجليد.",
+      "file": "penguin-story.mp3",
+      "sha256": "79dabf337a03eb94bb897190b04f0502c714aa658534814db8b6c813631ffa8d"
+    },
+    {
+      "id": "Rabbit",
+      "kind": "word",
+      "text": "أرنب",
+      "file": "rabbit-word.mp3",
+      "sha256": "004765183b795a0aca63e27c07c6ee6f8be53e1b7a68dd78b17533e988923105"
+    },
+    {
+      "id": "Rabbit",
+      "kind": "story",
+      "text": "سمعت أرنبة حفيفا قرب جحرها. أدارت أذنيها واستَمعت. خرج طائر صغير من بين الأوراق، فقفزت إلى بيتها تحت الأرض.",
+      "file": "rabbit-story.mp3",
+      "sha256": "ab6085a4ac1b26d87b638914ccffd58ddecbf047824f8ef09c9bbe6dd8fb8d9d"
+    },
+    {
+      "id": "Duck",
+      "kind": "word",
+      "text": "بطة",
+      "file": "duck-word.mp3",
+      "sha256": "c6cc0d5bde053326413983c2b46a82ef06bf2d6002b41c5c54f1978a1e268e38"
+    },
+    {
+      "id": "Duck",
+      "kind": "story",
+      "text": "قادت بطة فراخها إلى بركة هادئة. تردد أصغر فرخ عند الحافة. اقتربت أمه وأصدرت صوتا لطيفا، فدخل الماء وسبح مع أسرته.",
+      "file": "duck-story.mp3",
+      "sha256": "65ada33767a4f8560bb8d733926307db9600305e992a9e8e92294ea97e6c4bf7"
+    },
+    {
+      "id": "Giraffe",
+      "kind": "word",
+      "text": "زرافة",
+      "file": "giraffe-word.mp3",
+      "sha256": "9e7696e09af167e7985449d3b9f93102a18fee1cf90fb56eca44ebc9e62b8371"
+    },
+    {
+      "id": "Giraffe",
+      "kind": "story",
+      "text": "مدت زرافة رقبتها إلى أوراق شجرة عالية. راقبتها زرافة صغيرة ثم أكلت من غصن منخفض. استمتعتا بغداء من الأوراق.",
+      "file": "giraffe-story.mp3",
+      "sha256": "97d9a892384b3dcfdb16784ca9513ed51ec6052c13a81be037e7089d8ddaa966"
+    },
+    {
+      "id": "Apple",
+      "kind": "word",
+      "text": "تفاح",
+      "file": "apple-word.mp3",
+      "sha256": "43c327ebfca7039e2461bd207d7d0458df7e9c5fefdaf993b6927605a187076f"
+    },
+    {
+      "id": "Apple",
+      "kind": "story",
+      "text": "قطفت آية تفاحة مع البستاني. غسلتها في البيت وطلبت من شخص بالغ تقطيعها. شاركت أسرتها الشرائح المقرمشة.",
+      "file": "apple-story.mp3",
+      "sha256": "33f85e1afd919812674c7819b4ab96f1d85d7178f0fd34b37c7bf91f3297149a"
+    },
+    {
+      "id": "Banana",
+      "kind": "word",
+      "text": "موز",
+      "file": "banana-word.mp3",
+      "sha256": "3a683ec8a1c4075520dc5d7b84b3ad27b37e7f0c9ebd78af33a3affd326d2f3f"
+    },
+    {
+      "id": "Banana",
+      "kind": "story",
+      "text": "أخذ باسم موزة إلى الملعب. بعد اللعب جلس في الظل وقشرها. أكل الثمرة ووضع القشرة في سلة المهملات.",
+      "file": "banana-story.mp3",
+      "sha256": "923108ee8ec2fc76ffec13876f85aca2ce200de273b6394a4ddf91a84713eb01"
+    },
+    {
+      "id": "Mango",
+      "kind": "word",
+      "text": "مانجو",
+      "file": "mango-word.mp3",
+      "sha256": "deb62bd8ccc7b05366fa7c0db33f717385fd872488f50db586ba22f2225dd633"
+    },
+    {
+      "id": "Mango",
+      "kind": "story",
+      "text": "اختارت الجدة ثمرة مانجو ناضجة. ساعدت مريم على غسلها وتقطيعها. حفظت مريم قطعة لأخيها ليذوقها أيضا.",
+      "file": "mango-story.mp3",
+      "sha256": "69e20c7e0d5eeb18193b3ec6841a17ba0ffc4a6f29fe1661aaaf5123ca64d59d"
+    },
+    {
+      "id": "Orange",
+      "kind": "word",
+      "text": "برتقال",
+      "file": "orange-word.mp3",
+      "sha256": "64bda17833160fbf325522d62a8bdfa97a12d92475b0956b2f84c66f3515a36d"
+    },
+    {
+      "id": "Orange",
+      "kind": "story",
+      "text": "أحضر عمر برتقالة للنزهة. ساعدته أخته على تقشيرها. فصل الفصوص ووزعها ليأخذ كل فرد قطعة.",
+      "file": "orange-story.mp3",
+      "sha256": "d983f630ad2a33585c3eaeb4ab2cac68be17094277e2df35f72bc23dd9b7c9a8"
+    },
+    {
+      "id": "Strawberry",
+      "kind": "word",
+      "text": "فراولة",
+      "file": "strawberry-word.mp3",
+      "sha256": "e8d7fe3ccfcace711eb29f97e0af266d7bf0bc965c53d0af9f57410155964263"
+    },
+    {
+      "id": "Strawberry",
+      "kind": "story",
+      "text": "بحثت سارة بين أوراق الفراولة. تركت الثمار غير الناضجة واختارت ثمرة حمراء مع البستاني. غسلت الثمار وقدمتها لأسرتها.",
+      "file": "strawberry-story.mp3",
+      "sha256": "e890402a0b1390eee4881812f36d8f57edd1a89695a77bb22ed98224a85c2ae2"
+    },
+    {
+      "id": "Grapes",
+      "kind": "word",
+      "text": "عنب",
+      "file": "grapes-word.mp3",
+      "sha256": "b0d2b31492d8be1393196d496a76c1c2976b366943e9ec45107d1dd3b1d1f096"
+    },
+    {
+      "id": "Grapes",
+      "kind": "story",
+      "text": "رأت غادة عناقيد العنب في المزرعة. جمعها المزارع بعناية. غسل شخص بالغ بعض العنب وقطعه قطعا صغيرة للنزهة.",
+      "file": "grapes-story.mp3",
+      "sha256": "ab1d0bb8701c90d1af6968e5c4ee39e09bfb2b098ca0aae09f5fc8445a7bab30"
+    },
+    {
+      "id": "Watermelon",
+      "kind": "word",
+      "text": "بطيخ",
+      "file": "watermelon-word.mp3",
+      "sha256": "6a16857afac50091245b7eb923dea43f2082449c5f858e9dfe18864bf8a08b14"
+    },
+    {
+      "id": "Watermelon",
+      "kind": "story",
+      "text": "حمل وليد بطيخة إلى المطبخ بمساعدة أسرته. قطعها شخص بالغ، ورتب وليد القطع في طبق. جلس الجميع في الظل وتقاسموا الفاكهة.",
+      "file": "watermelon-story.mp3",
+      "sha256": "1e035d4e8518145a6d33e8309996ad0d8a9a36a49bc1eaea086c0ec7b9891191"
+    },
+    {
+      "id": "Pineapple",
+      "kind": "word",
+      "text": "أناناس",
+      "file": "pineapple-word.mp3",
+      "sha256": "8e52de83d5c68b59818dd027491a01ef072d22ccdcc51d68f786fedb7f6921bf"
+    },
+    {
+      "id": "Pineapple",
+      "kind": "story",
+      "text": "تأملت سلمى تاج الأناناس وقشرته الخشنة. قطع أبوها القشرة بعناية. أضافت سلمى قطع الثمرة إلى سلطة الفواكه.",
+      "file": "pineapple-story.mp3",
+      "sha256": "cd9d4f56b77aef2c589c8a9039387782a2c38e0ffb3fc7d9dfc55621a19c600d"
+    },
+    {
+      "id": "Papaya",
+      "kind": "word",
+      "text": "بابايا",
+      "file": "papaya-word.mp3",
+      "sha256": "704104a33904f1022ecff42ba14dc249720574c993728eaba6e67a6b3a997d56"
+    },
+    {
+      "id": "Papaya",
+      "kind": "story",
+      "text": "اشترت ليلى بابايا مع أمها. فتحتها الأم وأزالت البذور الداكنة. أضافت ليلى القطع البرتقالية إلى وجبة الإفطار.",
+      "file": "papaya-story.mp3",
+      "sha256": "f4c8c7329c2bd261245ac68d06d1cae7dbe01897912faf30d80c9d659ee81963"
+    },
+    {
+      "id": "Lemon",
+      "kind": "word",
+      "text": "ليمون",
+      "file": "lemon-word.mp3",
+      "sha256": "7033721467e78fce7d51789219fc25b3e35ab38a24897b8357844f1c2314c5f4"
+    },
+    {
+      "id": "Lemon",
+      "kind": "story",
+      "text": "ساعد بالغ لينا على قطع ليمونة. عصرت لينا العصير في إبريق ماء وحركته. أعدت شرابا لتشاركه مع الأسرة في النزهة.",
+      "file": "lemon-story.mp3",
+      "sha256": "4ff6e7e4460cfcf1890293850b54113a09f79b688707a91e7e9ec252915bdbb2"
+    },
+    {
+      "id": "Carrot",
+      "kind": "word",
+      "text": "جزر",
+      "file": "carrot-word.mp3",
+      "sha256": "ff4a85a0dbbe3a4a2e6b4ae933cf86032c8d074d4e9234934798fb1e1c477924"
+    },
+    {
+      "id": "Carrot",
+      "kind": "story",
+      "text": "رأت كريمة أوراقا خضراء في الحديقة. ساعدها البستاني على سحب جزرة من التربة. غسلها بالغ وقطعها للحساء.",
+      "file": "carrot-story.mp3",
+      "sha256": "93431a4410870a8c005431d0a718b54e15cc2a6fe2cad40e5be03e3df532f513"
+    },
+    {
+      "id": "Broccoli",
+      "kind": "word",
+      "text": "بروكلي",
+      "file": "broccoli-word.mp3",
+      "sha256": "d175c1828b72455284cf2b9aa8ef487cfaaac275237fb472b5e7b308e1aa4360"
+    },
+    {
+      "id": "Broccoli",
+      "kind": "story",
+      "text": "قال بلال إن البروكلي يشبه شجرة صغيرة. قسم أبوه الزهيرات وطهاها بالبخار. رتبها بلال بجوار الأرز في طبقه.",
+      "file": "broccoli-story.mp3",
+      "sha256": "f273af29d9922db8091284d805f11dc8384f7e862f1a19a68a006305cd0ab53a"
+    },
+    {
+      "id": "Tomato",
+      "kind": "word",
+      "text": "طماطم",
+      "file": "tomato-word.mp3",
+      "sha256": "3256b2b6ac2bd78b7b4f02f8ba84faef879b2d726362190aa312e4b7d676d314"
+    },
+    {
+      "id": "Tomato",
+      "kind": "story",
+      "text": "راقبت تالا ثمرة طماطم في الشرفة. تحولت من الأخضر إلى الأحمر. قطفتها مع أمها وغسلتها ثم أضافتاها إلى السلطة.",
+      "file": "tomato-story.mp3",
+      "sha256": "a31dbb6edfa024ca33c84cb08dc8dfad7ab11d627ba2532612271e7bffb5e9a0"
+    },
+    {
+      "id": "Potato",
+      "kind": "word",
+      "text": "بطاطس",
+      "file": "potato-word.mp3",
+      "sha256": "10146b132fdab611e55c29dac5dcb3a3e7d48fa97e67533acd08258c8380af77"
+    },
+    {
+      "id": "Potato",
+      "kind": "story",
+      "text": "حفرت بسمات مع جدها قرب نبات البطاطس. وجدت درنات تحت التربة. غسلها الجد وطهاها ثم هرسها للعشاء.",
+      "file": "potato-story.mp3",
+      "sha256": "cecbeeda067bb5a4bfc18beac3e5e6e69df2723c915d3c235b05bf7916959a96"
+    },
+    {
+      "id": "Corn",
+      "kind": "word",
+      "text": "ذرة",
+      "file": "corn-word.mp3",
+      "sha256": "8765d68f5790e3ab1f4c0c076a30e44ff1d68e0fc04cc3d463402c2ebe864884"
+    },
+    {
+      "id": "Corn",
+      "kind": "story",
+      "text": "نزعت نور الغلاف الأخضر عن كوز الذرة. وجدت خيوطا ناعمة وصفوفا من الحبوب. طهاه بالغ وأصبح جاهزا للطعام.",
+      "file": "corn-story.mp3",
+      "sha256": "6219a9593c1b626329295cb30cb4ab022539a43b86b44aeda90161a42885e381"
+    },
+    {
+      "id": "Pumpkin",
+      "kind": "word",
+      "text": "قرع",
+      "file": "pumpkin-word.mp3",
+      "sha256": "443e63d08e81c9faf766f239c090546ac2029c6edf8920f1214fafb9315c0245"
+    },
+    {
+      "id": "Pumpkin",
+      "kind": "story",
+      "text": "قاس فهد ثمرة القرع بخيط كل أسبوع. كبرت الثمرة، وعند الحصاد فتحها بالغ. صنعت الأسرة حساء من بعض القرع.",
+      "file": "pumpkin-story.mp3",
+      "sha256": "c1d97a3fb3b0d75c9ca1b01aa790037fa043fe042ce9e5e91d1fce833b70a340"
+    },
+    {
+      "id": "Cucumber",
+      "kind": "word",
+      "text": "خيار",
+      "file": "cucumber-word.mp3",
+      "sha256": "e3596e089e623c4a3f35da047a52c35edd002822e165db0e62720c1721707585"
+    },
+    {
+      "id": "Cucumber",
+      "kind": "story",
+      "text": "وجدت خلود خيارة بين أوراق النبات. ساعدها البستاني على قطفها. غسلاها وقطعاها، ثم رتبت الشرائح مع الطماطم.",
+      "file": "cucumber-story.mp3",
+      "sha256": "fd091126d78d18a5e0beccc72676b2f91db6c6eba6a24007fb92fcba781077d0"
+    },
+    {
+      "id": "Onion",
+      "kind": "word",
+      "text": "بصل",
+      "file": "onion-word.mp3",
+      "sha256": "374e4dcefeaefeebf13de06a09ae9405dc206ced42edff70eec8dd8737725a6b"
+    },
+    {
+      "id": "Onion",
+      "kind": "story",
+      "text": "راقب علي أباه يقشر بصلة. رأى طبقات ناعمة تحت القشرة الجافة. قطع الأب البصلة وطهاها لتكون بداية حساء الخضروات.",
+      "file": "onion-story.mp3",
+      "sha256": "55cce0b43fd1b47ce4513fb589cc1df5001ab07a578fa363bcffe6f9648880b8"
+    },
+    {
+      "id": "Peas",
+      "kind": "word",
+      "text": "بازلاء",
+      "file": "peas-word.mp3",
+      "sha256": "a6d8f652d7790612be0fcfe31974bf04942222d05e793fcc0edb3c3880e207e9"
+    },
+    {
+      "id": "Peas",
+      "kind": "story",
+      "text": "فتحت رنا قرن بازلاء مع جدتها. وجدت صفا من الحبات الخضراء. عدت الحبات ثم جمعتها في وعاء لتطهى مع الأرز.",
+      "file": "peas-story.mp3",
+      "sha256": "24591430b3a3325728f0e8bb89e00212b9206407bf46d01e29c563e9f6a2fdf2"
+    },
+    {
+      "id": "Spinach",
+      "kind": "word",
+      "text": "سبانخ",
+      "file": "spinach-word.mp3",
+      "sha256": "5b78e93a559cdac585e4c16be52b5c2fb9264917014b06273b0b2154c9a46e9d"
+    },
+    {
+      "id": "Spinach",
+      "kind": "story",
+      "text": "سقى سامي نبات السبانخ حتى كبرت أوراقه. جمع بعض الأوراق مع أمه. غسلتها وطهتها، فصارت الأوراق طرية.",
+      "file": "spinach-story.mp3",
+      "sha256": "b6999f8a5c28f3af62f25eee860c44019e85f02a0a4bc80dd95d942ed3e0d4b1"
+    },
+    {
+      "id": "Bread",
+      "kind": "word",
+      "text": "خبز",
+      "file": "bread-word.mp3",
+      "sha256": "fa54db4cd92c0cd87e5d7ebd76c182b12f00a764f0bb0d8af32892d5b5a1faa0"
+    },
+    {
+      "id": "Bread",
+      "kind": "story",
+      "text": "راقبت بسمة الخباز يعجن العجين. تركه ليرتفع، ثم أدخله الفرن. بعد أن برد الخبز أعدت الأسرة شطائر.",
+      "file": "bread-story.mp3",
+      "sha256": "6f6e3bad95a03e3c03dc1c3bf44297902ae0407a4b6d721fab6461b12f8ab565"
+    },
+    {
+      "id": "Cheese",
+      "kind": "word",
+      "text": "جبن",
+      "file": "cheese-word.mp3",
+      "sha256": "55c8f9e869c5f3d40302b1a0dccd3e73c6183114c9e3683181406fc8e602b452"
+    },
+    {
+      "id": "Cheese",
+      "kind": "story",
+      "text": "ساعد كريم في إعداد الغداء. بشر بالغ الجبن ووضعه على الخبز ثم سخنه. انتظر كريم حتى برد الخبز قليلا قبل تناوله.",
+      "file": "cheese-story.mp3",
+      "sha256": "ca94f4a19e2643b90d496ca475a21b65d1018156c915a582733e02e62361ab1d"
+    },
+    {
+      "id": "Egg",
+      "kind": "word",
+      "text": "بيض",
+      "file": "egg-word.mp3",
+      "sha256": "2b60757d32bed852ceb095c794f9e0fbb312e7cb55a138f5518f92aedfd7b385"
+    },
+    {
+      "id": "Egg",
+      "kind": "story",
+      "text": "حملت إيمان بيضة إلى المطبخ. كسرها بالغ في وعاء، وخفقتها إيمان. طهاها البالغ لتصبح جزءا من الإفطار.",
+      "file": "egg-story.mp3",
+      "sha256": "4b3bcfa5b0cbfc6697fa47489a91ac796245379777c4a320d8b02788f106bdd4"
+    },
+    {
+      "id": "Milk",
+      "kind": "word",
+      "text": "حليب",
+      "file": "milk-word.mp3",
+      "sha256": "ed280e75cad159728cf1735d3fcefe9ec621039354b340b7b67928962c62b791"
+    },
+    {
+      "id": "Milk",
+      "kind": "story",
+      "text": "زارت منى مزرعة ألبان. شرح المزارع كيف يجمع الحليب ويبرد ويجهز بأمان. في البيت أضافت منى الحليب إلى حبوب الإفطار.",
+      "file": "milk-story.mp3",
+      "sha256": "f2f6ebac8d2cb8f794757209c7b304e313669eec5620da856c7eed0c0e79e2cb"
+    },
+    {
+      "id": "Rice",
+      "kind": "word",
+      "text": "أرز",
+      "file": "rice-word.mp3",
+      "sha256": "6db201729a48d33a2259c85bb3a93cb7bbb75b7046f580af46ab60a15f5f811e"
+    },
+    {
+      "id": "Rice",
+      "kind": "story",
+      "text": "قاس رائد الأرز وساعد في غسله. أضاف بالغ الماء ووضع القدر على الموقد. صارت الحبوب طرية وقدمها رائد بجوار الخضروات.",
+      "file": "rice-story.mp3",
+      "sha256": "c0e81805cec351dc4929c2e406342671e1c8d432087f795b75e83adfe9c796cd"
+    },
+    {
+      "id": "Honey",
+      "kind": "word",
+      "text": "عسل",
+      "file": "honey-word.mp3",
+      "sha256": "6929c57747df5d1dc093b5d80cc1094c774a4be7975525711aa905a1c5a0172a"
+    },
+    {
+      "id": "Honey",
+      "kind": "story",
+      "text": "شاهدت هناء نحلة تزور الأزهار. شرح جدها أن النحل يصنع العسل من الرحيق. تذكرت هناء رحلة النحلة عندما رأت العسل على الخبز.",
+      "file": "honey-story.mp3",
+      "sha256": "fbcf3bf7f04624039c6d9fc93c93101f7b5209fa011f465a3cc0b7c0b1133866"
+    },
+    {
+      "id": "Pizza",
+      "kind": "word",
+      "text": "بيتزا",
+      "file": "pizza-word.mp3",
+      "sha256": "43c487580b8f9d620083e52344e121e37426bc3d9c32e7ff5cb1ef4dbd7bdc80"
+    },
+    {
+      "id": "Pizza",
+      "kind": "story",
+      "text": "فردت دانية العجين مع أبيها. أضافت الصلصة والخضروات والجبن. خبز الأب البيتزا، ثم قسموها وتقاسموها بعد أن بردت قليلا.",
+      "file": "pizza-story.mp3",
+      "sha256": "b7842ed76cce1ef178c717abd871ec666631e8ac001e4d1d8973bf39f5618896"
+    },
+    {
+      "id": "Pasta",
+      "kind": "word",
+      "text": "معكرونة",
+      "file": "pasta-word.mp3",
+      "sha256": "fb11f9ef63f0cb7c6233c0a5142da07fccb4cdc149148936731997ef6a77c13c"
+    },
+    {
+      "id": "Pasta",
+      "kind": "story",
+      "text": "اختار مازن معكرونة حلزونية للعشاء. سلقها بالغ حتى لانت. أضاف مازن صلصة الطماطم ولاحظ أنها تدخل بين اللفات.",
+      "file": "pasta-story.mp3",
+      "sha256": "a03425592b10c8df2336e0badea619bff5be800642497c206fd100b6401f51a3"
+    },
+    {
+      "id": "Yogurt",
+      "kind": "word",
+      "text": "لبن زبادي",
+      "file": "yogurt-word.mp3",
+      "sha256": "2468f50c9bac03e3be678bc2383e0cb855873269ca4ad825398c6ee94f1d26dc"
+    },
+    {
+      "id": "Yogurt",
+      "kind": "story",
+      "text": "وضعت يارا اللبن الزبادي في وعاء. أضافت قطعا مغسولة من الفراولة وحركتها. ظهرت دوامات وردية في اللبن الأبيض.",
+      "file": "yogurt-story.mp3",
+      "sha256": "d37181065b166e1e2707bf47d15583a569c314bf4cfbc481982c7f88d42db016"
+    },
+    {
+      "id": "Butter",
+      "kind": "word",
+      "text": "زبدة",
+      "file": "butter-word.mp3",
+      "sha256": "f5ac358ba06f75fb9970f514976b21f3cb2e68f080885e1159ba69136f10175b"
+    },
+    {
+      "id": "Butter",
+      "kind": "story",
+      "text": "وضعت بيان القشدة في مرطبان محكم مع جدتها. تناوبتا على رجه حتى تجمعت الزبدة. جهزتها الجدة ووضعت قليلا منها على خبز دافئ.",
+      "file": "butter-story.mp3",
+      "sha256": "a4607037c37e1a9a2d846efa54afcd7ce27aed15ffc1da2dcc00a805c1a857de"
+    }
+  ]
+}
